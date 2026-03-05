@@ -47,6 +47,10 @@ import {
   GitBranch,
   AlertTriangle,
 } from "lucide-react";
+import * as SimpleIcons from 'simple-icons';
+import openAiLogo from "../../assets/open-ai.png";
+import salesforceLogo from "../../assets/salesforce.png";
+import mondayLogo from "../../assets/monday.com.jpeg";
 import BookingModal from "../components/BookingModal";
 import AnimatedCounter from "../components/AnimatedCounter";
 import FeatureCard from "../components/FeatureCard";
@@ -61,6 +65,32 @@ import FAQSection from "../components/FAQSection";
 import DetailedCaseStudies from "../components/DetailedCaseStudies";
 import StatsGrid from "../components/StatsGrid";
 import RotatingHeadlineText from "../components/RotatingHeadlineText";
+
+// Helper component to render Simple Icons
+const BrandLogo = ({ iconSlug, fallback, color }: { iconSlug: string; fallback?: React.ReactNode; color?: string }) => {
+  const icon = (SimpleIcons as any)[`si${iconSlug}`];
+  
+  if (!icon && fallback) {
+    return <>{fallback}</>;
+  }
+  
+  if (!icon) {
+    return (
+      <div className="w-10 h-10 rounded-lg flex items-center justify-center bg-gray-100 text-gray-400 text-xs font-bold">
+        ?
+      </div>
+    );
+  }
+  
+  return (
+    <div className="w-10 h-10 rounded-lg flex items-center justify-center bg-white shadow-sm p-2">
+      <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width={24} height={24}>
+        <title>{icon.title}</title>
+        <path d={icon.path} fill={color || `#${icon.hex}`} />
+      </svg>
+    </div>
+  );
+};
 
 export default function HomeEnhanced() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
@@ -137,7 +167,7 @@ export default function HomeEnhanced() {
       name: "Make", 
       category: "Automation", 
       color: "#6D3AEC", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#6D3AEC" }}><Workflow className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Make" />, 
       url: "https://www.make.com",
       description: "Advanced visual automation platform with 1000+ app integrations and powerful scenario builder.",
       setupTime: "3 min"
@@ -146,7 +176,7 @@ export default function HomeEnhanced() {
       name: "Zapier", 
       category: "Automation", 
       color: "#FF4A00", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#FF4A00" }}><Zap className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Zapier" />, 
       url: "https://zapier.com",
       description: "Connect your apps and automate workflows with the most popular automation platform.",
       setupTime: "2 min"
@@ -155,7 +185,7 @@ export default function HomeEnhanced() {
       name: "OpenAI", 
       category: "AI", 
       color: "#10A37F", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#10A37F" }}><Brain className="w-6 h-6" /></div>, 
+      logo: <img src={openAiLogo} alt="OpenAI" className="w-10 h-10 rounded-lg object-contain bg-white shadow-sm p-1.5" />, 
       url: "https://openai.com",
       description: "Cutting-edge AI language models for intelligent automation and content generation.",
       setupTime: "5 min"
@@ -164,7 +194,7 @@ export default function HomeEnhanced() {
       name: "HubSpot", 
       category: "CRM", 
       color: "#FF7A59", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#FF7A59" }}><Users className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Hubspot" />, 
       url: "https://www.hubspot.com",
       description: "Complete CRM platform with marketing, sales, and service automation capabilities.",
       setupTime: "8 min"
@@ -173,7 +203,7 @@ export default function HomeEnhanced() {
       name: "Salesforce", 
       category: "CRM", 
       color: "#00A1E0", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#00A1E0" }}><Target className="w-6 h-6" /></div>, 
+      logo: <img src={salesforceLogo} alt="Salesforce" className="w-10 h-10 rounded-lg object-contain bg-white shadow-sm p-1.5" />, 
       url: "https://www.salesforce.com",
       description: "World's #1 CRM platform for enterprise sales and customer relationship management.",
       setupTime: "10 min"
@@ -182,7 +212,7 @@ export default function HomeEnhanced() {
       name: "Slack", 
       category: "Communication", 
       color: "#4A154B", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#4A154B" }}><MessageSquare className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Slack" />, 
       url: "https://slack.com",
       description: "Team collaboration and messaging platform with powerful integration capabilities.",
       setupTime: "2 min"
@@ -191,7 +221,7 @@ export default function HomeEnhanced() {
       name: "Gmail", 
       category: "Email", 
       color: "#EA4335", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#EA4335" }}><Mail className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Gmail" />, 
       url: "https://mail.google.com",
       description: "Google's email service with smart automation and filtering capabilities.",
       setupTime: "3 min"
@@ -200,7 +230,7 @@ export default function HomeEnhanced() {
       name: "Airtable", 
       category: "Database", 
       color: "#FCB400", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-gray-800" style={{ backgroundColor: "#FCB400" }}><Database className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Airtable" />, 
       url: "https://airtable.com",
       description: "Flexible spreadsheet-database hybrid with powerful API and automation features.",
       setupTime: "4 min"
@@ -209,7 +239,7 @@ export default function HomeEnhanced() {
       name: "Notion", 
       category: "Productivity", 
       color: "#000000", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#000000" }}><FileText className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Notion" />, 
       url: "https://www.notion.so",
       description: "All-in-one workspace for notes, docs, wikis, and project management.",
       setupTime: "3 min"
@@ -218,7 +248,7 @@ export default function HomeEnhanced() {
       name: "Stripe", 
       category: "Payments", 
       color: "#635BFF", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#635BFF" }}><CreditCard className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Stripe" />, 
       url: "https://stripe.com",
       description: "Complete payment infrastructure with subscription billing and revenue automation.",
       setupTime: "6 min"
@@ -227,7 +257,7 @@ export default function HomeEnhanced() {
       name: "Google Sheets", 
       category: "Spreadsheets", 
       color: "#0F9D58", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#0F9D58" }}><Table className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Googlesheets" />, 
       url: "https://sheets.google.com",
       description: "Collaborative spreadsheets with real-time editing and powerful formula capabilities.",
       setupTime: "2 min"
@@ -236,7 +266,7 @@ export default function HomeEnhanced() {
       name: "Asana", 
       category: "Project Mgmt", 
       color: "#F06A6A", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#F06A6A" }}><ListChecks className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Asana" />, 
       url: "https://asana.com",
       description: "Project management platform for team coordination and workflow automation.",
       setupTime: "5 min"
@@ -245,7 +275,7 @@ export default function HomeEnhanced() {
       name: "Trello", 
       category: "Project Mgmt", 
       color: "#0079BF", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#0079BF" }}><Kanban className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Trello" />, 
       url: "https://trello.com",
       description: "Visual project boards with kanban-style task management and automation.",
       setupTime: "3 min"
@@ -254,7 +284,7 @@ export default function HomeEnhanced() {
       name: "Calendly", 
       category: "Scheduling", 
       color: "#006BFF", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#006BFF" }}><Calendar className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Calendly" />, 
       url: "https://calendly.com",
       description: "Automated scheduling tool that eliminates back-and-forth emails.",
       setupTime: "4 min"
@@ -263,7 +293,7 @@ export default function HomeEnhanced() {
       name: "Mailchimp", 
       category: "Email Marketing", 
       color: "#FFE01B", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-gray-800" style={{ backgroundColor: "#FFE01B" }}><Send className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Mailchimp" />, 
       url: "https://mailchimp.com",
       description: "Email marketing platform with automation, analytics, and CRM features.",
       setupTime: "6 min"
@@ -272,7 +302,7 @@ export default function HomeEnhanced() {
       name: "Intercom", 
       category: "Support", 
       color: "#1F8DED", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#1F8DED" }}><Phone className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Intercom" />, 
       url: "https://www.intercom.com",
       description: "Customer messaging platform with chatbots and automated support workflows.",
       setupTime: "7 min"
@@ -281,7 +311,7 @@ export default function HomeEnhanced() {
       name: "Typeform", 
       category: "Forms", 
       color: "#262627", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#262627" }}><ClipboardList className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Typeform" />, 
       url: "https://www.typeform.com",
       description: "Beautiful forms and surveys with conversational interfaces and logic jumps.",
       setupTime: "3 min"
@@ -290,7 +320,7 @@ export default function HomeEnhanced() {
       name: "QuickBooks", 
       category: "Accounting", 
       color: "#2CA01C", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#2CA01C" }}><Calculator className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Quickbooks" />, 
       url: "https://quickbooks.intuit.com",
       description: "Complete accounting software with automated invoicing and expense tracking.",
       setupTime: "8 min"
@@ -299,7 +329,7 @@ export default function HomeEnhanced() {
       name: "Shopify", 
       category: "E-commerce", 
       color: "#95BF47", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#95BF47" }}><ShoppingCart className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Shopify" />, 
       url: "https://www.shopify.com",
       description: "E-commerce platform with inventory management and order automation.",
       setupTime: "10 min"
@@ -308,7 +338,7 @@ export default function HomeEnhanced() {
       name: "ClickUp", 
       category: "Project Mgmt", 
       color: "#7B68EE", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#7B68EE" }}><CheckSquare className="w-6 h-6" /></div>, 
+      logo: <BrandLogo iconSlug="Clickup" />, 
       url: "https://clickup.com",
       description: "All-in-one productivity platform with tasks, docs, goals, and automation.",
       setupTime: "5 min"
@@ -317,7 +347,7 @@ export default function HomeEnhanced() {
       name: "Monday", 
       category: "Project Mgmt", 
       color: "#FF3D57", 
-      logo: <div className="w-10 h-10 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: "#FF3D57" }}><Layout className="w-6 h-6" /></div>, 
+      logo: <img src={mondayLogo} alt="Monday.com" className="w-10 h-10 rounded-lg object-contain bg-white shadow-sm p-1.5" />, 
       url: "https://monday.com",
       description: "Work operating system with customizable workflows and visual project tracking.",
       setupTime: "6 min"

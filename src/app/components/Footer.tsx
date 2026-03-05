@@ -1,5 +1,5 @@
 import { ImageWithFallback } from "./figma/ImageWithFallback";
-import tasknovaLogo from "../../assets/tasknova-logo.png";
+import tasknovaLogo from "../../assets/tasknova-logo-white-bg.png";
 import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, ArrowRight, Zap, Target, CheckCircle2, Clock, ExternalLink, Heart, Sparkles, Shield } from "lucide-react";
 import { motion } from "motion/react";
 import { useState } from "react";
@@ -53,13 +53,9 @@ export default function Footer({ onBookingClick }: FooterProps) {
   };
 
   const socialLinks = [
-    { name: "Facebook", icon: Facebook, href: "https://facebook.com", color: "hover:text-[#3b5998]" },
-    { name: "Twitter", icon: Twitter, href: "https://twitter.com", color: "hover:text-[#1DA1F2]" },
-    { name: "LinkedIn", icon: Linkedin, href: "https://linkedin.com", color: "hover:text-[#0A66C2]" },
-    { name: "Instagram", icon: Instagram, href: "https://instagram.com", color: "hover:text-[#E1306C]" },
-    { name: "Email", icon: Mail, href: "mailto:hello@tasknova.ai", color: "hover:text-[#EA4335]" },
-    { name: "Phone", icon: Phone, href: "tel:+15551234567", color: "hover:text-[#2563EB]" },
-    { name: "MapPin", icon: MapPin, href: "https://maps.google.com", color: "hover:text-[#FF5722]" },
+    { name: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/company/tasknovaorg/", color: "hover:text-[#0A66C2]" },
+    { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/tasknova.io/", color: "hover:text-[#E1306C]" },
+    { name: "Email", icon: Mail, href: "mailto:contact.tasknova@gmail.com", color: "hover:text-[#EA4335]" },
   ];
 
   return (
@@ -175,10 +171,10 @@ export default function Footer({ onBookingClick }: FooterProps) {
                   <Phone className="w-4 h-4" />
                   <span>+1 (555) 123-4567</span>
                 </div>
-                <div className="flex items-center gap-3 group cursor-pointer hover:text-[#2563EB] transition-colors">
+                <a href="mailto:contact.tasknova@gmail.com" className="flex items-center gap-3 group cursor-pointer hover:text-[#2563EB] transition-colors">
                   <Mail className="w-4 h-4" />
-                  <span>hello@tasknova.ai</span>
-                </div>
+                  <span>contact.tasknova@gmail.com</span>
+                </a>
                 <div className="flex items-center gap-3 group cursor-pointer hover:text-[#2563EB] transition-colors">
                   <Clock className="w-4 h-4" />
                   <span>Mon-Fri: 9AM - 6PM PST</span>
@@ -239,8 +235,8 @@ export default function Footer({ onBookingClick }: FooterProps) {
                 <motion.a
                   key={social.name}
                   href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={social.href.startsWith('mailto:') ? undefined : "_blank"}
+                  rel={social.href.startsWith('mailto:') ? undefined : "noopener noreferrer"}
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.9 }}
                   className={`w-10 h-10 bg-white/5 hover:bg-white/10 rounded-lg flex items-center justify-center transition-all ${social.color}`}
