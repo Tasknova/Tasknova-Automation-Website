@@ -16,7 +16,7 @@ export default function WhatsAppNurtureEngine() {
   const features = [
     { icon: <GitBranch className="w-6 h-6" />, title: "Detect Dependency Conflicts", description: "Maps dependencies across GitHub, Jira, and Slack to identify when one team is blocked waiting for another team's work to complete.", benefits: ["Real-time dependency tracking", "Cross-tool analysis", "Proactive conflict detection"] },
     { icon: <AlertTriangle className="w-6 h-6" />, title: "Flag Cross-Team Delays", description: "Automatically alerts when Team A's work is blocked by Team B's delayed ticket, giving leadership time to intervene before it cascades.", benefits: ["Instant Slack alerts", "Escalation workflows", "48hrs earlier visibility"] },
-    { icon: <BarChart3 className="w-6 h-6" />, title: "Generate Weekly Coordination Summary", description: "AI compiles a weekly report for VPs showing all cross-team dependencies, blockers, and coordination gaps—no manual status gathering required.", benefits: ["Auto-generated reports", "Executive-level summaries", "Trend analysis"] },
+    { icon: <BarChart3 className="w-6 h-6" />, title: "Generate Weekly Coordination Summary", description: "AI compiles a weekly report for VPs showing all cross-team dependencies, blockers, and coordination gaps. No manual status gathering required.", benefits: ["Auto-generated reports", "Executive-level summaries", "Trend analysis"] },
     { icon: <Zap className="w-6 h-6" />, title: "Reduce VP Oversight Hours", description: "Eliminates 80% of coordination meetings by giving leadership real-time visibility into cross-team status without constant check-ins.", benefits: ["10+ hours saved weekly", "Real-time dashboards", "No more sync meetings"] },
   ];
 

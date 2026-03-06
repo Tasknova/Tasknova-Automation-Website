@@ -29,7 +29,7 @@ export default function RealEstateSolutions() {
     {
       icon: <MapPin className="w-6 h-6" />,
       title: "Listing Distribution System",
-      description: "Upload once, distribute everywhere. Automatically sync listings to MLS, Zillow, Realtor.com, social media, and your website with optimized descriptions and images.",
+      description: "Upload once, distribute everywhere. Automatically sync listings to MLS, Zillow, Realtor.com, social media, and your website. Descriptions and images get formatted for each platform.",
       benefits: ["One-click distribution", "Automated updates", "Consistent branding"],
     },
     {

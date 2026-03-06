@@ -75,7 +75,7 @@ export default function BuildersSolutions() {
     {
       metric: "100%",
       label: "Compliance Confidence",
-      description: "Automated tracking ensures nothing falls through cracks",
+      description: "Automated tracking means nothing falls through",
     },
   ];
 
@@ -105,7 +105,7 @@ export default function BuildersSolutions() {
             </div>
 
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-              Streamline Projects<br />From Bid to Completion
+              Automate Projects<br />From Bid to Completion
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed">
               AI-powered systems that automate project tracking, vendor coordination, documentation, and client communication so you can build faster and more profitably

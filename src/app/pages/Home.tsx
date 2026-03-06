@@ -90,7 +90,7 @@ export default function Home() {
               </motion.h1>
 
               <p className="text-xl text-gray-300 leading-relaxed max-w-xl">
-                We build AI-powered growth systems that eliminate manual work and automate your revenue engine.
+                We build AI systems that handle the repetitive work your team hates doing. So you can focus on growing.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -220,7 +220,7 @@ export default function Home() {
               <span className="text-red-600">Killing Your Growth</span>
             </motion.h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Every hour spent on repetitive tasks is an hour not spent scaling your business.
+              Every hour your team spends on repetitive tasks? That's an hour they're not growing your business.
             </p>
           </motion.div>
 
@@ -229,28 +229,28 @@ export default function Home() {
               {
                 icon: Users,
                 title: "Lost Leads",
-                description: "Prospects slip through the cracks while you're busy with manual follow-ups",
+                description: "Prospects slip through while you're drowning in manual follow-ups. By the time you reach out, they've already gone with someone faster.",
                 stat: "40%",
                 statLabel: "leads lost",
               },
               {
                 icon: Target,
                 title: "Manual Follow-ups",
-                description: "Spending hours every day on repetitive outreach and responses",
+                description: "Hours every day. Just emailing, calling, checking in. Over and over.",
                 stat: "10hrs",
                 statLabel: "wasted daily",
               },
               {
                 icon: Database,
                 title: "Scattered Data",
-                description: "Information spread across tools with no single source of truth",
+                description: "Half your info lives in one tool, the other half somewhere else. Nobody knows what's actually happening.",
                 stat: "5+",
                 statLabel: "tools used",
               },
               {
                 icon: Zap,
                 title: "Operational Chaos",
-                description: "Team drowning in admin work instead of driving revenue",
+                description: "Your best people spend 60% of their time on admin instead of the work they were hired to do.",
                 stat: "60%",
                 statLabel: "time on admin",
               },
@@ -330,7 +330,7 @@ export default function Home() {
               </span>
             </motion.h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-              Intelligent infrastructure that works 24/7 to grow your revenue.
+              Intelligent infrastructure. Works 24/7. Grows your revenue while you sleep.
             </p>
           </motion.div>
 
@@ -339,28 +339,28 @@ export default function Home() {
               {
                 icon: Target,
                 title: "Digital Scrum Master",
-                description: "Stop spending 10 hours per week chasing sprint updates. Auto detect stalled tickets and flag blockers.",
+                description: "Stop spending 10 hours/week chasing sprint updates. This auto-detects stalled tickets and flags blockers before they kill your sprint.",
                 metric: "70%",
                 metricLabel: "less chasing",
               },
               {
                 icon: Briefcase,
                 title: "CRM Coordinator",
-                description: "Your CRM should not depend on your reps remembering to update it. Auto log calls and alert on dormant deals.",
+                description: "Your CRM shouldn't depend on reps remembering to update it. This logs calls automatically and alerts you when deals go dormant.",
                 metric: "90%",
                 metricLabel: "less manual input",
               },
               {
                 icon: GitBranch,
                 title: "Cross Team Coordination Engine",
-                description: "When frontend waits for backend and nobody knows why. Detect dependency conflicts automatically.",
+                description: "Frontend waiting for backend and nobody knows why. This detects dependency conflicts before they cascade into bigger problems.",
                 metric: "15hrs",
                 metricLabel: "saved/week",
               },
               {
                 icon: Users,
                 title: "Pro Implementation Manager",
-                description: "Your onboarding team spends 40% of time chasing customers. Auto track and nudge stalled steps.",
+                description: "Onboarding teams waste 40% of their time chasing customers. This tracks stalled steps and nudges people automatically.",
                 metric: "40%",
                 metricLabel: "faster onboarding",
               },
@@ -405,7 +405,7 @@ export default function Home() {
               How It Works
             </motion.h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              From audit to scale in four strategic steps.
+              We move fast. Most clients see results in weeks, not months.
             </p>
           </div>
 
@@ -414,22 +414,22 @@ export default function Home() {
               {
                 number: "01",
                 title: "Audit",
-                description: "We analyze your current workflows and identify automation opportunities",
+                description: "We map out where you're losing time and money to manual work",
               },
               {
                 number: "02",
                 title: "Architect",
-                description: "Design custom AI systems tailored to your business needs",
+                description: "We map systems that work with how your team actually operates",
               },
               {
                 number: "03",
                 title: "Deploy",
-                description: "Build and integrate intelligent automation into your stack",
+                description: "Build it, test it, get it working with all your tools",
               },
               {
                 number: "04",
                 title: "Scale",
-                description: "Optimize and expand your AI systems as you grow",
+                description: "We keep improving the systems as your business grows",
               },
             ].map((step, index) => (
               <div key={index} className="relative">
@@ -461,7 +461,7 @@ export default function Home() {
               AI Systems & Services
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Premium automation infrastructure built for growth.
+              Here's what we build for companies like yours.
             </p>
           </div>
 
@@ -470,32 +470,32 @@ export default function Home() {
               {
                 icon: Target,
                 title: "AI Lead Systems",
-                description: "Capture and convert more leads with intelligent automation",
+                description: "Stop losing leads because your team can't follow up fast enough",
               },
               {
                 icon: Zap,
                 title: "Workflow Automation",
-                description: "Streamline operations and eliminate repetitive tasks",
+                description: "Automate the repetitive tasks that waste your team's time",
               },
               {
                 icon: LineChart,
                 title: "Marketing Automation",
-                description: "Scale your marketing with AI-powered campaigns",
+                description: "Run campaigns that actually convert without manual work",
               },
               {
                 icon: DollarSign,
                 title: "Financial Automation",
-                description: "Automate invoicing, payments, and financial reporting",
+                description: "Invoicing and payment tracking that happens automatically",
               },
               {
                 icon: Bot,
                 title: "Custom AI Agents",
-                description: "Intelligent agents that handle tasks autonomously",
+                description: "AI that handles specific tasks your business needs done",
               },
               {
                 icon: Database,
                 title: "Data Integration",
-                description: "Unify your tech stack with seamless data flow",
+                description: "Connect your tools so data flows without manual entry",
               },
             ].map((service, index) => (
               <div
@@ -532,7 +532,7 @@ export default function Home() {
               Built For Your Industry
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Specialized AI systems for growth-focused businesses.
+              We've built systems for these industries. Yours might be next.
             </p>
           </div>
 
@@ -566,7 +566,7 @@ export default function Home() {
               Real Results
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              See how we've transformed businesses with AI automation.
+              What actually happens when you work with us.
             </p>
           </div>
 
@@ -638,7 +638,7 @@ export default function Home() {
               Seamless Integrations
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Connect with the tools you already use. Our AI systems integrate with 100+ platforms.
+              Connect with all your tools. We integrate with 100+ platforms you already use.
             </p>
           </div>
 
@@ -690,7 +690,7 @@ export default function Home() {
               Trusted by Growth Leaders
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              See how TaskNova has transformed businesses across industries.
+              Here's what our clients say.
             </p>
           </div>
 
@@ -700,19 +700,19 @@ export default function Home() {
                 quote: "TaskNova built us an AI lead system that captures and qualifies prospects automatically. We went from 30 to 120 qualified leads per month.",
                 author: "Sarah Chen",
                 role: "CEO, GrowthLabs Marketing",
-                metric: "4x Lead Growth",
+                metric: "4x",
               },
               {
-                quote: "The AI CRM automation saved our team 20 hours per week. We can finally focus on high-value work instead of data entry and follow-ups.",
+                quote: "The AI CRM automation saved us 20 hours weekly. My team can finally focus on high-value work instead of endless data entry.",
                 author: "Michael Rodriguez",
                 role: "Operations Director, BuildRight Construction",
-                metric: "20hrs/week Saved",
+                metric: "20hrs",
               },
               {
-                quote: "Their AI agents handle our entire sales pipeline. From lead capture to invoicing, everything runs on autopilot. Game changer for our agency.",
+                quote: "Their AI agents handle our entire sales pipeline. From lead capture to invoicing, everything runs on autopilot. Best decision we made this year.",
                 author: "Jessica Thompson",
                 role: "Founder, Apex Real Estate Group",
-                metric: "2.5x Revenue",
+                metric: "2.5x",
               },
             ].map((testimonial, index) => (
               <motion.div
@@ -788,7 +788,7 @@ export default function Home() {
                 name: "Growth System",
                 price: "$9,500",
                 period: "one-time + $899/mo",
-                description: "For scaling businesses that need comprehensive automation",
+                description: "For scaling businesses that need multiple systems working together",
                 features: [
                   "3 AI automation systems",
                   "Up to 10 integrations",
@@ -901,7 +901,7 @@ export default function Home() {
             {[
               {
                 question: "What exactly does TaskNova do?",
-                answer: "We build custom AI automation systems that eliminate manual work in your business. From lead capture to customer management to financial operations, we create intelligent workflows that run 24/7 without human intervention.",
+                answer: "Custom AI automation that eliminates manual work in your business. Lead capture, customer management, financial ops. Intelligent workflows that run 24/7 with zero human babysitting.",
               },
               {
                 question: "How is this different from hiring a VA or using Zapier?",
@@ -913,7 +913,7 @@ export default function Home() {
               },
               {
                 question: "Do I need technical knowledge to use this?",
-                answer: "Not at all. We build everything for you and provide training for your team. Our systems are designed to run autonomously in the background. You'll have a dashboard to monitor performance, but no technical skills are required.",
+                answer: "Not at all. We handle everything and train your team. Systems run in the background. You get a dashboard to check performance. Zero technical skills needed.",
               },
               {
                 question: "What if my current tools change or I need updates?",
@@ -977,7 +977,7 @@ export default function Home() {
             Build Your AI Growth System
           </h2>
           <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
-            Stop wasting time on manual work. Let's build the intelligent infrastructure your business needs to scale.
+            Stop wasting time on manual work. Let's build AI systems that actually help your business grow.
           </p>
           <button
             onClick={() => setIsBookingOpen(true)}

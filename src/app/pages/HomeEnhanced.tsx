@@ -148,7 +148,7 @@ export default function HomeEnhanced() {
     {
       icon: Zap,
       title: "Launch & Scale",
-      description: "Go live with your Digital Scrum Master, CRM Coordinator, or Pro Implementation Manager - then optimize based on real performance data.",
+      description: "Go live with your Digital Scrum Master, CRM Coordinator, or Pro Implementation Manager. Then we improve it based on how it actually performs.",
       duration: "Week 5+",
     },
   ];
@@ -547,7 +547,7 @@ export default function HomeEnhanced() {
             className="text-xl lg:text-2xl text-gray-400 max-w-3xl mx-auto mb-12 leading-relaxed"
           >
             TaskNova builds intelligent AI systems that eliminate manual work,
-            capture more leads, and scale your revenue — all on autopilot.
+            capture more leads, and scale your revenue. All on autopilot.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -559,15 +559,15 @@ export default function HomeEnhanced() {
           >
             <button
               onClick={() => setIsBookingOpen(true)}
-              className="group px-8 py-5 bg-gradient-to-r from-[#2563EB] to-[#7C3AED] text-white text-lg font-semibold rounded-xl hover:shadow-2xl hover:shadow-blue-500/50 transition-all hover:scale-105 flex items-center gap-2"
+              className="group px-8 py-5 bg-gradient-to-r from-[#2563EB] to-[#7C3AED] text-white text-lg font-semibold rounded-xl hover:shadow-2xl hover:shadow-blue-500/50 transition-all hover:scale-105 flex items-center gap-2 cursor-pointer"
             >
               Book Free Automation Audit
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </button>
-            <button className="px-8 py-5 bg-white/10 backdrop-blur-md text-white text-lg font-semibold rounded-xl border border-white/20 hover:bg-white/20 transition-all flex items-center gap-2">
+            <Link to="/templates" className="px-8 py-5 bg-white/10 backdrop-blur-md text-white text-lg font-semibold rounded-xl border border-white/20 hover:bg-white/20 transition-all flex items-center gap-2 cursor-pointer">
               View Case Studies
               <ChevronRight className="w-5 h-5" />
-            </button>
+            </Link>
           </motion.div>
 
           {/* Trust indicators */}
@@ -1178,7 +1178,7 @@ export default function HomeEnhanced() {
                 metric: "15hrs saved",
               },
               {
-                quote: "The CRM Coordinator keeps our Salesforce pristine. Every call, email, and meeting is logged automatically—100% accuracy.",
+                quote: "The CRM Coordinator keeps our Salesforce pristine. Every call, email, and meeting is logged automatically. 100% accuracy.",
                 author: "Michael Rodriguez",
                 role: "VP Sales, GrowthStack",
                 metric: "90% auto-logged",
@@ -1251,7 +1251,7 @@ export default function HomeEnhanced() {
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               See exactly how we've helped businesses like yours scale with AI automation. 
-              These aren't hypothetical case studies—these are detailed breakdowns of actual client implementations.
+              These aren't hypothetical case studies. These are detailed breakdowns of actual client implementations.
             </p>
           </motion.div>
 
@@ -1331,7 +1331,7 @@ export default function HomeEnhanced() {
             transition={{ delay: 0.1 }}
             className="text-xl text-gray-400 mb-12 max-w-2xl mx-auto"
           >
-            Book a free execution audit and discover how Execution Automation Engines can transform your operations in 30 days.
+            Book a free execution audit and see how Execution Automation Engines can help your operations in 30 days.
           </motion.p>
           <motion.button
             initial={{ opacity: 0, y: 20 }}

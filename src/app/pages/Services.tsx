@@ -30,7 +30,7 @@ export default function Services() {
       title: "Digital Scrum Master",
       headline: "Stop spending 10 hours per week chasing sprint updates.",
       description: "For product and engineering teams",
-      serviceDescription: "We integrate with Jira, Linear, or Asana to monitor ticket velocity, detect blockers in real-time, and send automated alerts to PMs and engineering leads—so you always know sprint health without asking.",
+      serviceDescription: "We integrate with Jira, Linear, or Asana to monitor ticket velocity, detect blockers in real-time, and send automated alerts to PMs and engineering leads. You always know sprint health without asking.",
       features: [
         "Auto detects stalled tickets",
         "Flags hidden blockers",
@@ -46,7 +46,7 @@ export default function Services() {
       title: "CRM Coordinator",
       headline: "Your CRM should not depend on your reps remembering to update it.",
       description: "Pipeline hygiene automation",
-      serviceDescription: "We connect to HubSpot, Salesforce, or Pipedrive to auto-log call notes, create follow-up tasks based on conversation outcomes, and alert managers when deals go dormant—keeping your pipeline clean without manual data entry.",
+      serviceDescription: "We connect to HubSpot, Salesforce, or Pipedrive to auto-log call notes, create follow-up tasks based on conversation outcomes, and alert managers when deals go dormant. Your pipeline stays clean without manual data entry.",
       features: [
         "Auto log call outcomes",
         "Auto create follow up tasks",
@@ -62,7 +62,7 @@ export default function Services() {
       title: "Cross Team Coordination Engine",
       headline: "When frontend waits for backend and nobody knows why.",
       description: "For growing product companies",
-      serviceDescription: "We map dependencies across GitHub, Jira, and Slack to identify when teams are blocked by other teams, flag coordination gaps early, and generate weekly summaries for VPs—so leadership knows where to intervene before delays cascade.",
+      serviceDescription: "We map dependencies across GitHub, Jira, and Slack to identify when teams are blocked by other teams, flag coordination gaps early, and generate weekly summaries for VPs. Leadership knows where to intervene before delays cascade.",
       features: [
         "Detect dependency conflicts",
         "Flag cross team delays",
@@ -78,7 +78,7 @@ export default function Services() {
       title: "Pro Implementation Manager",
       headline: "Your onboarding team spends 40% of time chasing customers.",
       description: "For B2B SaaS",
-      serviceDescription: "We integrate with your customer success tools and product analytics to track onboarding milestones, automatically nudge customers on stalled steps, and alert your CS team when accounts show churn signals—reducing time-to-value and manual follow-ups.",
+      serviceDescription: "We integrate with your customer success tools and product analytics to track onboarding milestones, automatically nudge customers on stalled steps, and alert your CS team when accounts show churn signals. Time-to-value drops, manual follow-ups disappear.",
       features: [
         "Track stalled onboarding steps",
         "Auto nudge customers",
@@ -106,7 +106,7 @@ export default function Services() {
             Execution Automation Engines
           </h1>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            Stop wasting time on manual chasing. Our engines reduce sprint overhead by 70%, cut CRM input by 90%, and eliminate coordination delays—without you lifting a finger.
+            Stop wasting time on manual chasing. Our engines reduce sprint overhead by 70%, cut CRM input by 90%, and eliminate coordination delays. All without you lifting a finger.
           </p>
         </div>
       </section>

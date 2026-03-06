@@ -28,7 +28,7 @@ export default function WorkflowOrchestration() {
     {
       icon: <GitBranch className="w-6 h-6" />,
       title: "Dependency Conflict Detection",
-      description: "Map dependencies across GitHub, Jira, and Slack to identify when frontend is blocked by backend—before standups reveal the problem.",
+      description: "Map dependencies across GitHub, Jira, and Slack to identify when frontend is blocked by backend. Catch it before standups reveal the problem.",
     },
     {
       icon: <AlertTriangle className="w-6 h-6" />,
@@ -48,7 +48,7 @@ export default function WorkflowOrchestration() {
     {
       icon: <Clock className="w-6 h-6" />,
       title: "Waiting Time Tracking",
-      description: "Track how long teams wait for dependencies and identify patterns—which teams are bottlenecks, which handoffs fail.",
+      description: "Track how long teams wait for dependencies and identify patterns. Which teams are bottlenecks, which handoffs fail.",
     },
     {
       icon: <BarChart3 className="w-6 h-6" />,

@@ -36,7 +36,7 @@ export default function MarketingAutomation() {
       icon: Share2,
       title: "Social Media Automation",
       description:
-        "Schedule, publish, and optimize social media content across all platforms with AI-powered recommendations.",
+        "Schedule and publish social media content across all platforms. AI suggests what works best.",
     },
     {
       icon: Target,
@@ -48,7 +48,7 @@ export default function MarketingAutomation() {
       icon: BarChart3,
       title: "A/B Testing & Optimization",
       description:
-        "Continuously test and optimize campaigns with automated A/B testing that learns and improves performance over time.",
+        "Automated A/B testing runs constantly. Tests everything. Learns what converts. Gets better over time.",
     },
     {
       icon: TrendingUp,
@@ -217,7 +217,7 @@ export default function MarketingAutomation() {
               Complete Marketing Automation Suite
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Everything you need to automate, optimize, and scale your marketing efforts
+              Everything you need to automate and scale your marketing
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

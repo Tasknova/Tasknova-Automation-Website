@@ -52,7 +52,7 @@ export default function SmartMeetingScheduler() {
     {
       icon: <Zap className="w-6 h-6" />,
       title: "Automated Reminders",
-      description: "Send automated email and SMS reminders at strategic intervals—24 hours before, 1 hour before, and 15 minutes before.",
+      description: "Send automated email and SMS reminders at strategic intervals (24 hours before, 1 hour before, and 15 minutes before).",
       benefits: ["Email & SMS reminders", "Custom reminder timing", "50% fewer no-shows"],
     },
     {
@@ -89,7 +89,7 @@ export default function SmartMeetingScheduler() {
   const howItWorks = [
     {
       step: "Set Your Availability",
-      description: "Connect your calendar and define your scheduling rules—meeting types, duration, buffer times, and blackout dates.",
+      description: "Connect your calendar and define your scheduling rules (meeting types, duration, buffer times, and blackout dates).",
     },
     {
       step: "Prospect Books Time",

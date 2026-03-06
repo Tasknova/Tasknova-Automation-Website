@@ -62,8 +62,8 @@ export default function DetailedCaseStudies() {
       industry: "Sales Automation SaaS",
       logo: Zap,
       logoColor: "from-[#2563EB] to-[#7C3AED]",
-      challenge: "GrowthStack's sales team of 12 AEs was supposed to log every call, email, and meeting in Salesforce—but compliance was only 35%. Deals were slipping through cracks, pipeline forecasts were wildly inaccurate, and leadership had no idea what was actually happening in the field.",
-      solution: "We deployed a CRM Coordinator that automatically logs every customer interaction from Gmail, Zoom, Slack, and phone systems into Salesforce. It captures call notes, extracts key discussion points, updates deal stages, and flags when follow-ups are overdue—all without reps lifting a finger.",
+      challenge: "GrowthStack's sales team of 12 AEs was supposed to log every call, email, and meeting in Salesforce, but compliance was only 35%. Deals were slipping through cracks, pipeline forecasts were wildly inaccurate, and leadership had no idea what was actually happening in the field.",
+      solution: "We deployed a CRM Coordinator that automatically logs every customer interaction from Gmail, Zoom, Slack, and phone systems into Salesforce. It captures call notes, extracts key discussion points, updates deal stages, and flags when follow-ups are overdue. All without reps lifting a finger.",
       results: [
         { metric: "CRM Data Completeness", before: "35%", after: "98%", improvement: "+180%" },
         { metric: "Time Spent Logging", before: "8 hrs/week", after: "0 hrs/week", improvement: "100% eliminated" },
@@ -71,7 +71,7 @@ export default function DetailedCaseStudies() {
         { metric: "Deal Slippage", before: "18%", after: "4%", improvement: "78% reduction" }
       ],
       testimonial: {
-        quote: "Our CRM used to be a black hole. Now it's pristine—100% accurate, always up-to-date, without any manual work. Our reps actually trust the data, forecasting is predictable, and leadership has perfect visibility. This changed our entire revenue operation.",
+        quote: "Our CRM used to be a black hole. Now it's pristine. 100% accurate, always up-to-date, without any manual work. Our reps actually trust the data, forecasting is predictable, and leadership has perfect visibility. This changed our entire revenue operation.",
         author: "Michael Rodriguez",
         role: "VP of Sales",
         image: UserCircle
@@ -89,7 +89,7 @@ export default function DetailedCaseStudies() {
       logo: Home,
       logoColor: "from-[#2563EB] to-[#7C3AED]",
       challenge: "CloudVault's customer success team was manually onboarding 15-20 new enterprise customers per month. Each implementation required 40+ hours of setup, training, and hand-holding. Time-to-value was 45 days, churn was high, and the CS team was completely maxed out.",
-      solution: "We built a Pro Implementation Manager that orchestrates the entire onboarding journey—sends personalized welcome sequences, schedules kickoff calls, provisions accounts, delivers training materials, tracks milestone completion, and alerts CSMs when customers get stuck. Everything runs on autopilot.",
+      solution: "We built a Pro Implementation Manager that orchestrates the entire onboarding journey. Sends personalized welcome sequences, schedules kickoff calls, provisions accounts, delivers training materials, tracks milestone completion, and alerts CSMs when customers get stuck. Everything runs on autopilot.",
       results: [
         { metric: "Time-to-Value", before: "45 days", after: "18 days", improvement: "60% faster" },
         { metric: "CSM Hours per Onboarding", before: "40 hrs", after: "12 hrs", improvement: "70% reduction" },

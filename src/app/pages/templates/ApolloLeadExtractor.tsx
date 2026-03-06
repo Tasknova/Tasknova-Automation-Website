@@ -47,7 +47,7 @@ export default function ApolloLeadExtractor() {
     {
       icon: <Sparkles className="w-6 h-6" />,
       title: "Auto-Nudge Customers",
-      description: "Automatically sends personalized email and Slack nudges when customers haven't completed a step within your target timeframe—keeping momentum going.",
+      description: "Automatically sends personalized email and Slack nudges when customers haven't completed a step within your target timeframe. Keeps momentum going.",
       benefits: ["Automated reminder sequences", "Multi-channel nudges", "Personalized messaging"],
     },
     {
@@ -59,7 +59,7 @@ export default function ApolloLeadExtractor() {
     {
       icon: <Zap className="w-6 h-6" />,
       title: "Reduce Manual Follow-Ups",
-      description: "Eliminates 90% of manual reminder emails, check-in messages, and status tracking—freeing your CS team to focus on high-touch support.",
+      description: "Eliminates 90% of manual reminder emails, check-in messages, and status tracking. Frees your CS team to focus on high-touch support.",
       benefits: ["90% less manual work", "Automated check-ins", "More time for value delivery"],
     },
   ];
@@ -90,7 +90,7 @@ export default function ApolloLeadExtractor() {
   const howItWorks = [
     {
       step: "Map Your Onboarding Workflow",
-      description: "Define your onboarding milestones and success criteria—product setup, training completion, integration deployment, first value milestone, etc.",
+      description: "Define your onboarding milestones and success criteria (product setup, training completion, integration deployment, first value milestone, etc.).",
     },
     {
       step: "Connect Your Tools",

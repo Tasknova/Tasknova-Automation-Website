@@ -40,7 +40,7 @@ export default function FAQSection() {
     {
       category: "Integration",
       question: "What if I don't use popular tools like Salesforce or HubSpot?",
-      answer: "No problem. We specialize in custom integrations and can connect virtually any system—whether it's a niche industry platform, legacy software, or a custom-built solution. Our team has experience with hundreds of platforms across every vertical."
+      answer: "No problem. We specialize in custom integrations and can connect virtually any system. Whether it's a niche industry platform, legacy software, or a custom-built solution, we can handle it. Our team has experience with hundreds of platforms across every vertical."
     },
     {
       category: "Security",
@@ -70,7 +70,7 @@ export default function FAQSection() {
     {
       category: "Results",
       question: "How do you measure ROI and success?",
-      answer: "We track everything: time saved, leads generated, revenue impacted, error reduction, and process efficiency. You'll get a real-time dashboard showing all metrics, and we conduct monthly reviews to optimize performance. We're obsessed with data and continuous improvement."
+      answer: "We track everything: time saved, leads generated, revenue impacted, error reduction. You get a real-time dashboard with all the metrics. Monthly reviews to see what's working and what needs tweaking. We're obsessed with data."
     },
     {
       category: "Customization",

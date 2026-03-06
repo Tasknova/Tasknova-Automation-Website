@@ -131,7 +131,7 @@ export default function Industries() {
             Built For Your Industry
           </h1>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            Specialized execution automation engines designed for the unique challenges of your business. Stop wasting hours on manual chasing—automate what matters.
+            Specialized execution automation engines designed for the unique challenges of your business. Stop wasting hours on manual chasing. Automate what matters.
           </p>
         </div>
       </section>
@@ -257,7 +257,7 @@ export default function Industries() {
         
         <div className="relative max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-            Ready to Transform Your Industry?
+            Ready to Automate Your Operations?
           </h2>
           <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
             Let's build the AI systems that will give you an unfair advantage in your market.

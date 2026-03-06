@@ -12,7 +12,7 @@ export default function AIAgents() {
       tagline: "For product and engineering teams",
       headline: "Stop spending 10 hours per week chasing sprint updates.",
       description:
-        "Auto-detect stalled tickets, flag hidden blockers, and get alerts before sprint failure—without manual check-ins.",
+        "Auto-detect stalled tickets, flag hidden blockers, and get alerts before sprint failure. No manual check-ins needed.",
       capabilities: [
         "Auto detects stalled tickets",
         "Flags hidden blockers",
@@ -27,7 +27,7 @@ export default function AIAgents() {
       tagline: "Pipeline hygiene automation",
       headline: "Your CRM should not depend on your reps remembering to update it.",
       description:
-        "Automatically log calls, create follow-up tasks, and alert you on dormant deals—so reps can focus on selling.",
+        "Automatically log calls, create follow-up tasks, and alert you on dormant deals. Reps can focus on selling.",
       capabilities: [
         "Auto log call outcomes",
         "Auto create follow up tasks",
@@ -42,7 +42,7 @@ export default function AIAgents() {
       tagline: "For growing product companies",
       headline: "When frontend waits for backend and nobody knows why.",
       description:
-        "Detect dependency conflicts, flag cross-team delays, and generate weekly summaries—reducing VP oversight hours.",
+        "Detect dependency conflicts, flag cross-team delays, and generate weekly summaries. Reduce VP oversight hours.",
       capabilities: [
         "Detect dependency conflicts",
         "Flag cross team delays",
@@ -57,7 +57,7 @@ export default function AIAgents() {
       tagline: "For B2B SaaS",
       headline: "Your onboarding team spends 40% of time chasing customers.",
       description:
-        "Track stalled onboarding steps, auto-nudge customers, and flag churn risk during onboarding—reducing manual follow-ups.",
+        "Track stalled onboarding steps, auto-nudge customers, and flag churn risk during onboarding. Manual follow-ups go away.",
       capabilities: [
         "Track stalled onboarding steps",
         "Auto nudge customers",
@@ -88,7 +88,7 @@ export default function AIAgents() {
             Execution Automation Engines
           </h1>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            Stop wasting hours on manual chasing. Our engines automatically detect delays, flag blockers, and keep your team moving—without you lifting a finger.
+            Stop wasting hours on manual chasing. Our engines automatically detect delays, flag blockers, and keep your team moving. All without you lifting a finger.
           </p>
         </div>
       </section>
@@ -184,7 +184,7 @@ export default function AIAgents() {
                   "Make decisions and take actions without human intervention",
               },
               {
-                title: "Seamlessly Integrated",
+                title: "Works With Your Tools",
                 description:
                   "Connect with your entire tech stack out of the box",
               },

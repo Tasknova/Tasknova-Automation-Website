@@ -27,12 +27,12 @@ export default function AILeadEngine() {
     {
       icon: <Target className="w-6 h-6" />,
       title: "Auto Stall Detection",
-      description: "Monitor ticket velocity across Jira, Linear, or Asana and automatically flag tickets that haven't moved in 48+ hours—before they derail your sprint.",
+      description: "Monitor ticket velocity across Jira, Linear, or Asana and automatically flag tickets that haven't moved in 48+ hours. Catch them before they derail your sprint.",
     },
     {
       icon: <AlertTriangle className="w-6 h-6" />,
       title: "Blocker Alerts",
-      description: "Detect hidden blockers by analyzing ticket dependencies, assignee workload, and cross-team dependencies—get alerts before standups, not after.",
+      description: "Detect hidden blockers by analyzing ticket dependencies, assignee workload, and cross-team dependencies. Get alerts before standups, not after.",
     },
     {
       icon: <LineChart className="w-6 h-6" />,
@@ -42,17 +42,17 @@ export default function AILeadEngine() {
     {
       icon: <Clock className="w-6 h-6" />,
       title: "Sprint Failure Prediction",
-      description: "AI models predict sprint completion probability based on current velocity, blockers, and historical patterns—know by Wednesday if you'll hit Friday.",
+      description: "AI models predict sprint completion probability based on current velocity, blockers, and historical patterns. Know by Wednesday if you'll hit Friday.",
     },
     {
       icon: <Users className="w-6 h-6" />,
       title: "Smart PM Alerts",
-      description: "Only alert PMs and engineering leads when intervention is actually needed—no spam, just signal.",
+      description: "Only alert PMs and engineering leads when intervention is actually needed. No spam, just signal.",
     },
     {
       icon: <BarChart3 className="w-6 h-6" />,
       title: "Real-Time Sprint Health Dashboard",
-      description: "Visual dashboard showing sprint progress, at-risk tickets, team capacity, and bottlenecks—updated in real-time from your project management tools.",
+      description: "Visual dashboard showing sprint progress, at-risk tickets, team capacity, and bottlenecks. Updated in real-time from your project management tools.",
     },
   ];
 
@@ -94,7 +94,7 @@ export default function AILeadEngine() {
     {
       step: "1",
       title: "Connect",
-      description: "Integrate with Jira, Linear, Asana, GitHub, or GitLab in minutes—no code required.",
+      description: "Integrate with Jira, Linear, Asana, GitHub, or GitLab in minutes. No code required.",
     },
     {
       step: "2",
@@ -109,7 +109,7 @@ export default function AILeadEngine() {
     {
       step: "4",
       title: "Alert",
-      description: "Send smart notifications to PMs and engineering leads—only when intervention is needed.",
+      description: "Send smart notifications to PMs and engineering leads. Only when intervention is needed.",
     },
     {
       step: "5",
@@ -119,7 +119,7 @@ export default function AILeadEngine() {
     {
       step: "6",
       title: "Improve",
-      description: "Historical data shows patterns—which tickets stall, which engineers are overloaded, which sprints succeed.",
+      description: "Historical data shows patterns. Which tickets stall, which engineers are overloaded, which sprints succeed.",
     },
   ];
 
@@ -331,7 +331,7 @@ export default function AILeadEngine() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Ready to Transform Your Lead Generation?
+              Ready to Fix Your Lead Generation?
             </h2>
             <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
               Let's build an AI Lead Engine that captures, qualifies, and converts leads on autopilot

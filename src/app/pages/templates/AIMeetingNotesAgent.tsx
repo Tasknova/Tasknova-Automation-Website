@@ -15,9 +15,9 @@ export default function AIMeetingNotesAgent() {
 
   const features = [
     { icon: <Zap className="w-6 h-6" />, title: "Auto Log Call Outcomes", description: "Automatically transcribe calls and sync outcomes, key discussion points, and next steps to your CRM deal record. Works with Zoom, Google Meet, and phone systems.", benefits: ["Auto-transcribe calls", "Sync to HubSpot/Salesforce", "Zero manual logging"] },
-    { icon: <CheckCircle2 className="w-6 h-6" />, title: "Auto Create Follow-Up Tasks", description: "AI analyzes conversation outcomes and automatically creates follow-up tasks with due dates, priorities, and context—so reps never miss a next step.", benefits: ["AI-generated tasks", "Auto-assign to reps", "Smart due dates"] },
+    { icon: <CheckCircle2 className="w-6 h-6" />, title: "Auto Create Follow-Up Tasks", description: "AI analyzes conversation outcomes and automatically creates follow-up tasks with due dates, priorities, and context. Reps never miss a next step.", benefits: ["AI-generated tasks", "Auto-assign to reps", "Smart due dates"] },
     { icon: <AlertTriangle className="w-6 h-6" />, title: "Alert on Dormant Deals", description: "Monitors deal activity and sends Slack alerts when opportunities haven't been touched in 7+ days, preventing revenue leakage.", benefits: ["Proactive alerts", "Customizable thresholds", "Slack/email notifications"] },
-    { icon: <Database className="w-6 h-6" />, title: "Reduce Manual CRM Input", description: "Automatically updates deal stages, contact info, and activity history based on email, calendar, and call data—keeping your CRM clean without manual work.", benefits: ["90% less manual entry", "Real-time updates", "Complete activity history"] },
+    { icon: <Database className="w-6 h-6" />, title: "Reduce Manual CRM Input", description: "Automatically updates deal stages, contact info, and activity history based on email, calendar, and call data. Keeps your CRM clean without manual work.", benefits: ["90% less manual entry", "Real-time updates", "Complete activity history"] },
   ];
 
   const outcomes = [
@@ -29,7 +29,7 @@ export default function AIMeetingNotesAgent() {
 
   const howItWorks = [
     { step: "Connect Your CRM & Tools", description: "Integrate with HubSpot, Salesforce, or Pipedrive + your call, email, and calendar platforms. One-time 15-minute setup." },
-    { step: "AI Monitors Activity", description: "The CRM Coordinator watches all sales activity—calls, emails, meetings, calendar events—and extracts key information automatically." },
+    { step: "AI Monitors Activity", description: "The CRM Coordinator watches all sales activity (calls, emails, meetings, calendar events) and extracts key information automatically." },
     { step: "Auto-Log & Update", description: "Call notes, email outcomes, and meeting summaries are automatically logged to the right deal and contact records in your CRM." },
     { step: "Get Proactive Alerts", description: "Receive Slack notifications when deals go dormant, follow-ups are overdue, or pipeline hygiene needs attention." },
   ];

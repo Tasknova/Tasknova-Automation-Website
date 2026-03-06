@@ -27,7 +27,7 @@ export default function ConsultantsSolutions() {
     {
       icon: <Users className="w-6 h-6" />,
       title: "Client Onboarding Automation",
-      description: "Streamlined intake forms, automated discovery calls scheduling, contract generation, payment processing, and project kickoff—all without manual coordination.",
+      description: "Streamlined intake forms, automated discovery calls scheduling, contract generation, payment processing, and project kickoff. All without manual coordination.",
       benefits: ["Instant onboarding", "Automated scheduling", "E-signature contracts"],
     },
     {

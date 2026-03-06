@@ -173,7 +173,7 @@ export default function Templates() {
             Execution Automation Engines
           </h1>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            Production-ready automation engines you can deploy in days. Stop wasting hours on manual chasing—reduce sprint overhead by 70%, cut CRM input by 90%, and eliminate coordination delays.
+            Production-ready automation engines you can deploy in days. Stop wasting hours on manual chasing. Reduce sprint overhead by 70%, cut CRM input by 90%, and eliminate coordination delays.
           </p>
         </div>
       </section>

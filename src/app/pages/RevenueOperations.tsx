@@ -27,17 +27,17 @@ export default function RevenueOperations() {
     {
       icon: <CheckSquare className="w-6 h-6" />,
       title: "Auto-Track Onboarding Milestones",
-      description: "Monitor customer progress across HubSpot, Notion, or project management tools—know which customers are stuck before they churn.",
+      description: "Monitor customer progress across HubSpot, Notion, or project management tools. Know which customers are stuck before they churn.",
     },
     {
       icon: <AlertTriangle className="w-6 h-6" />,
       title: "Stalled Customer Alerts",
-      description: "Get notifications when customers haven't completed milestones in 7+ days—before frustration turns into churn.",
+      description: "Get notifications when customers haven't completed milestones in 7+ days. Catch them before frustration turns into churn.",
     },
     {
       icon: <Bell className="w-6 h-6" />,
       title: "Auto-Send Follow-Up Reminders",
-      description: "Automatically send personalized reminders to customers who are behind on implementation—without manual tracking.",
+      description: "Automatically send personalized reminders to customers who are behind on implementation. No manual tracking needed.",
     },
     {
       icon: <FileText className="w-6 h-6" />,
@@ -47,7 +47,7 @@ export default function RevenueOperations() {
     {
       icon: <Clock className="w-6 h-6" />,
       title: "Time-to-Value Tracking",
-      description: "Measure average time to complete onboarding and identify bottlenecks—which steps slow customers down, which CSMs need support.",
+      description: "Measure average time to complete onboarding and identify bottlenecks. Which steps slow customers down, which CSMs need support.",
     },
     {
       icon: <BarChart3 className="w-6 h-6" />,
@@ -81,7 +81,7 @@ export default function RevenueOperations() {
     {
       metric: "3x",
       label: "Increased Efficiency",
-      description: "Streamline onboarding processes and improve customer satisfaction",
+      description: "Automate onboarding and improve customer satisfaction",
     },
   ];
 

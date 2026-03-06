@@ -27,7 +27,7 @@ export default function SmartCRM() {
     {
       icon: <Phone className="w-6 h-6" />,
       title: "Auto-Log Call Outcomes",
-      description: "Automatically capture call notes, outcomes, and next steps from HubSpot, Salesforce, or Pipedrive—no manual data entry required.",
+      description: "Automatically capture call notes, outcomes, and next steps from HubSpot, Salesforce, or Pipedrive. No manual data entry required.",
     },
     {
       icon: <FileText className="w-6 h-6" />,
@@ -37,7 +37,7 @@ export default function SmartCRM() {
     {
       icon: <AlertCircle className="w-6 h-6" />,
       title: "Dormant Deal Alerts",
-      description: "Get notifications when deals haven't had activity in 7+ days—before they go cold and slip through the cracks.",
+      description: "Get notifications when deals haven't had activity in 7+ days. Catch them before they go cold and slip through the cracks.",
     },
     {
       icon: <Clock className="w-6 h-6" />,
@@ -47,7 +47,7 @@ export default function SmartCRM() {
     {
       icon: <Users className="w-6 h-6" />,
       title: "Manager Visibility",
-      description: "Weekly digests for sales managers showing pipeline health, at-risk deals, and rep activity—without micromanaging.",
+      description: "Weekly digests for sales managers showing pipeline health, at-risk deals, and rep activity. No micromanaging needed.",
     },
     {
       icon: <BarChart3 className="w-6 h-6" />,
@@ -71,7 +71,7 @@ export default function SmartCRM() {
     {
       metric: "90%",
       label: "Less Manual CRM Input",
-      description: "Stop wasting hours updating fields—it happens automatically",
+      description: "Stop wasting hours updating fields. It happens automatically.",
     },
     {
       metric: "7 days",

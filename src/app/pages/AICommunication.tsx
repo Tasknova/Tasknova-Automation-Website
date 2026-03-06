@@ -60,7 +60,7 @@ export default function AICommunication() {
     "Coordinate communication across all channels",
     "A/B test content and timing automatically",
     "Handle customer replies with AI understanding",
-    "Track engagement and optimize performance",
+    "Track engagement and improve what works",
     "Maintain consistent brand voice everywhere",
   ];
 
@@ -78,7 +78,7 @@ export default function AICommunication() {
     {
       metric: "3x",
       label: "Better Engagement",
-      description: "AI-optimized content and timing improve open and click rates",
+      description: "Better content and timing means more opens and clicks",
     },
     {
       metric: "24/7",
@@ -255,7 +255,7 @@ export default function AICommunication() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Ready to Transform Your Communication?
+              Ready to Automate Your Communication?
             </h2>
             <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
               Let's build AI-powered communication that engages customers and drives conversions

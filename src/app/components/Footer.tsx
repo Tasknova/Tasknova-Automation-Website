@@ -268,7 +268,7 @@ export default function Footer({ onBookingClick }: FooterProps) {
           viewport={{ once: true }}
           className="mt-12 p-6 bg-gradient-to-r from-[#2563EB] to-[#7C3AED] rounded-2xl text-center"
         >
-          <h3 className="text-2xl font-bold mb-2">Ready to Transform Your Business?</h3>
+          <h3 className="text-2xl font-bold mb-2">Ready to Automate Your Business?</h3>
           <p className="text-white/80 mb-4">Book a free audit and see what AI can do for you</p>
           <motion.button
             onClick={onBookingClick}

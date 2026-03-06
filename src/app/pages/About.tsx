@@ -17,7 +17,7 @@ export default function About() {
     {
       name: "Aarav Varma",
       role: "Co-Founder & CEO",
-      bio: "Visionary entrepreneur with a passion for leveraging AI to transform business operations. Aarav leads TaskNova's strategic direction and client partnerships, ensuring every system built delivers measurable impact.",
+      bio: "Aarav started TaskNova after seeing too many growing companies drown in manual work. He focuses on strategy and making sure every system we build actually moves the needle for clients.",
       expertise: ["AI Strategy", "Business Growth", "Systems Architecture"],
       linkedIn: "https://www.linkedin.com/in/aaravvarma/",
       image: aaravVarmaImage,
@@ -25,7 +25,7 @@ export default function About() {
     {
       name: "Mihir Mandviya",
       role: "Co-Founder & CTO",
-      bio: "Technology expert specializing in building scalable AI infrastructure. Mihir architects the intelligent systems that power TaskNova's automation solutions, combining cutting-edge AI with practical business applications.",
+      bio: "Mihir builds the AI systems that power everything we do. Before TaskNova, he spent years building automation infrastructure for scaling startups. Now he helps our clients do the same.",
       expertise: ["AI Engineering", "Automation Architecture", "Technical Leadership"],
       linkedIn: "https://www.linkedin.com/in/mihirmandviya/",
       image: mihirMandviyaImage,
@@ -57,7 +57,7 @@ export default function About() {
     {
       year: "2022",
       title: "The Problem",
-      description: "Our founders saw growth-stage businesses drowning in manual work. They were scaling revenue but operations couldn't keep up. Hiring wasn't the solution—systems were.",
+      description: "Our founders saw growth-stage businesses drowning in manual work. They were scaling revenue but operations couldn't keep up. Hiring wasn't the solution. Systems were.",
     },
     {
       year: "2023",
@@ -72,7 +72,7 @@ export default function About() {
     {
       year: "2025",
       title: "The Future",
-      description: "We're building the operating system for AI-powered growth. Every business will run on intelligent infrastructure—we're making that future happen today.",
+      description: "Every business will run on AI infrastructure. We're making that happen faster.",
     },
   ];
 
@@ -80,7 +80,7 @@ export default function About() {
     {
       icon: <Target className="w-6 h-6" />,
       title: "Results Over Activity",
-      description: "We don't measure success by tasks completed or hours logged. We measure impact: revenue increased, time saved, and growth unlocked.",
+      description: "We measure what matters. Revenue up, time saved, deals closed. Not hours logged or tasks completed.",
     },
     {
       icon: <Shield className="w-6 h-6" />,
@@ -100,12 +100,12 @@ export default function About() {
     {
       icon: <Lightbulb className="w-6 h-6" />,
       title: "Innovation as Standard",
-      description: "We're always experimenting with the latest AI breakthroughs. You get cutting-edge technology, not last year's solutions.",
+      description: "We use the newest AI tech as soon as it's stable. You get what works today, not what was popular last year.",
     },
     {
       icon: <Award className="w-6 h-6" />,
       title: "Excellence in Craft",
-      description: "Our systems aren't just functional—they're elegant, maintainable, and built to last. We take pride in the quality of our work.",
+      description: "Our systems work. They're built to last. We take pride in the quality.",
     },
   ];
 
@@ -151,16 +151,16 @@ export default function About() {
                 <span className="text-sm font-semibold text-[#2563EB]">What We Do</span>
               </div>
               <h2 className="text-4xl lg:text-5xl font-bold text-[#0F172A] mb-6">
-                We Build AI Growth Systems, Not Automation Workflows
+                AI Systems That Help Companies Scale
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed mb-6">
-                We're not a traditional automation agency. We're infrastructure engineers who build AI-powered systems that eliminate repetitive work and unlock scalable growth.
+                We're not an automation agency. Think of us more as infrastructure engineers who happen to specialize in AI.
               </p>
               <p className="text-xl text-gray-600 leading-relaxed mb-6">
-                Every business reaches a point where manual processes become the bottleneck to growth. You can't hire fast enough. You can't scale operations efficiently. Growth becomes painful instead of exciting.
+                Here's the problem most teams face. You're growing, but everything takes longer. Leads slip through. Data entry piles up. Your team spends half their time on admin.
               </p>
               <p className="text-xl text-gray-600 leading-relaxed">
-                That's where TaskNova comes in. We build the intelligent systems that let you scale revenue without scaling headcount, complexity, or chaos.
+                That's where we help. AI systems that handle the repetitive stuff. Your team focuses on what matters.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-6">
@@ -201,7 +201,7 @@ export default function About() {
               Our Methodology
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We combine AI expertise, systems thinking, and business strategy to build infrastructure that scales
+              We combine AI expertise, systems thinking, and business strategy. Build infrastructure that actually scales.
             </p>
           </div>
 
@@ -210,32 +210,32 @@ export default function About() {
               {
                 step: "01",
                 title: "Deep Business Analysis",
-                description: "We don't start with technology—we start with your business model, growth goals, and bottlenecks. We map your entire operation to find the highest-leverage automation opportunities.",
+                description: "We start with your business, not the tech. We find where you're losing time and money, then figure out what to automate.",
               },
               {
                 step: "02",
                 title: "AI-Native Architecture",
-                description: "We design systems with AI at the core, not bolted on. Every workflow leverages machine learning, natural language processing, and intelligent decision-making from day one.",
+                description: "AI systems from scratch. Not just connecting tools. Intelligent workflows that make decisions, learn patterns, get smarter.",
               },
               {
                 step: "03",
                 title: "Rapid Implementation",
-                description: "We deploy production-ready systems in weeks, not months. You see ROI immediately—time saved, revenue increased, and growth accelerated.",
+                description: "Most automation takes months. We ship in weeks. You see results fast, then we keep building.",
               },
               {
                 step: "04",
-                title: "Continuous Optimization",
-                description: "AI systems get smarter over time. We monitor performance, optimize algorithms, and continuously improve your infrastructure as your business scales.",
+                title: "Continuous Improvement",
+                description: "Your AI systems get better as they run. We monitor everything, fix what breaks, and improve what works.",
               },
               {
                 step: "05",
                 title: "Knowledge Transfer",
-                description: "We don't create dependency. We train your team, document everything, and ensure you can maintain and evolve your systems independently.",
+                description: "We don't create dependency. We train your team, document everything. You own your systems and can evolve them without us.",
               },
               {
                 step: "06",
                 title: "Strategic Partnership",
-                description: "We're not vendors—we're partners. As you grow, we're available to expand your infrastructure, add new capabilities, and solve emerging challenges.",
+                description: "We're partners, not vendors. As you grow, we grow with you. We expand your infrastructure, add new capabilities, and solve new challenges.",
               },
             ].map((item, index) => (
               <motion.div
@@ -268,10 +268,10 @@ export default function About() {
             Our Belief
           </h2>
           <p className="text-2xl text-gray-700 leading-relaxed mb-8 font-medium">
-            "We believe that AI isn't about replacing humans—it's about amplifying them. The future belongs to businesses that leverage intelligent systems to eliminate busywork and focus on what truly matters: strategy, creativity, and relationships."
+            AI isn't about replacing people. It's about letting people do better work.
           </p>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Too many talented people spend their days on repetitive tasks instead of leveraging their unique skills. We're on a mission to change that. Every system we build frees someone to do more meaningful work, make a bigger impact, and build a better business.
+            Too many smart people waste their days on repetitive tasks instead of using their actual skills. We build systems that free them to do real work. Strategy. Creativity. Building relationships.
           </p>
         </div>
       </section>
@@ -294,7 +294,7 @@ export default function About() {
                 Mission
               </h2>
               <p className="text-gray-600 leading-relaxed">
-                Eliminate repetitive work and build intelligent systems that free businesses to focus on what matters: strategy, creativity, and growth. We exist to make AI infrastructure accessible to every growth-stage business.
+                Build AI systems that let businesses focus on strategy, creativity, and growth. Make this tech accessible to every company trying to scale, not just enterprises.
               </p>
             </motion.div>
 
@@ -313,7 +313,7 @@ export default function About() {
                 Vision
               </h2>
               <p className="text-gray-600 leading-relaxed">
-                A world where every growth-stage business has access to enterprise-level AI infrastructure that scales with their ambition. Where companies compete on strategy, not operational capacity.
+                Every growing business should have access to enterprise-level AI, not just Fortune 500s. Companies should compete on strategy, not who can afford the most people.
               </p>
             </motion.div>
 
@@ -332,7 +332,7 @@ export default function About() {
                 Philosophy
               </h2>
               <p className="text-gray-600 leading-relaxed">
-                Systems over people. Infrastructure over services. Long-term partnerships over short-term projects. We're building the operating system for AI-powered growth.
+                Build systems, not projects. Think infrastructure, not services. Partner long-term, not just one project and done.
               </p>
             </motion.div>
           </div>
@@ -587,7 +587,7 @@ export default function About() {
             Ready to Build Your AI Infrastructure?
           </h2>
           <p className="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
-            Let's discuss how we can eliminate manual work and unlock scalable growth for your business.
+            Let's talk about how AI systems can help your business grow faster.
           </p>
           <a
             href="#book"

@@ -42,13 +42,13 @@ export default function FinancialAutomation() {
       icon: FileText,
       title: "Financial Reporting Automation",
       description:
-        "Generate comprehensive financial reports automatically with real-time insights into revenue, expenses, and profitability.",
+        "Generate financial reports automatically. Revenue, expenses, profitability. All in real-time.",
     },
     {
       icon: Calculator,
       title: "Revenue Recognition",
       description:
-        "Automate complex revenue recognition rules and ensure compliance with accounting standards like ASC 606.",
+        "Automate complex revenue recognition and stay compliant with accounting standards like ASC 606.",
     },
     {
       icon: TrendingUp,
@@ -153,7 +153,7 @@ export default function FinancialAutomation() {
                 <span className="text-sm font-medium">Financial Automation</span>
               </div>
               <h1 className="text-5xl lg:text-7xl font-bold mb-6 leading-[1.1] tracking-tight">
-                Streamline Your Financial Operations
+                Automate Your Financial Operations
               </h1>
               <p className="text-xl text-gray-400 mb-8 leading-relaxed">
                 Automate invoicing, billing, expenses, and reporting to save time, reduce errors, and gain real-time financial visibility.

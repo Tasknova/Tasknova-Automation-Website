@@ -102,7 +102,7 @@ export default function LinkedInLeadBot() {
     },
     {
       step: "Get Proactive Alerts",
-      description: "Receive Slack notifications when tickets stall, blockers emerge, or sprint health degrades—before it's too late.",
+      description: "Receive Slack notifications when tickets stall, blockers emerge, or sprint health degrades. Catch issues before it's too late.",
     },
   ];
 

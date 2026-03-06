@@ -41,7 +41,7 @@ export default function AnalyticsInsights() {
     {
       icon: <Database className="w-6 h-6" />,
       title: "Unified Data Sources",
-      description: "Combine data from all your tools—CRM, marketing, sales, support, finance—into a single source of truth for complete visibility.",
+      description: "Combine data from all your tools (CRM, marketing, sales, support, finance) into a single source of truth for complete visibility.",
     },
     {
       icon: <Activity className="w-6 h-6" />,
@@ -51,7 +51,7 @@ export default function AnalyticsInsights() {
     {
       icon: <Eye className="w-6 h-6" />,
       title: "Automated Reporting",
-      description: "Schedule reports to be generated and distributed automatically—daily, weekly, monthly—with insights and commentary included.",
+      description: "Schedule reports to be generated and distributed automatically (daily, weekly, monthly) with insights and commentary included.",
     },
   ];
 
